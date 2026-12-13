@@ -6,6 +6,21 @@
   <link rel="stylesheet" href="style.css">
   <title>A.A.M chunk errors</title>
   <link rel="icon" type="image/png" href="AAMlogo.png">
+    <!-- 1. Charger la bibliothèque model-viewer -->
+  <script type="module" src="https://googleapis.com"></script>
+
+  <style>
+    /* Style du cadre 3D (similaire à votre fond sombre actuel) */
+    model-viewer {
+      width: 320px;
+      height: 360px;
+      background-color: #1a1817;
+      border-radius: 0.5rem;
+      border: 1px solid #333;
+      /* Garde les pixels nets pour les textures Minecraft */
+      image-rendering: pixelated; 
+    }
+  </style>
 </head>
 <body>
 
@@ -28,7 +43,14 @@
       <h3>l'origine du creeper</h3>
       <p>Le Creeper est né le 31 août 2009 par le créateur du jeu Markus « Notch » Persson. En essayant de coder un cochon, Notch a inversé par erreur les dimensions de la longueur et de la hauteur (en inversant les axes X/Y ou hauteur/longueur).</p>
       
-      <iframe src="https://blockbenchworkshop.com/embed/model/elma_taburlas/peeper" title="Cochon-creeper" loading="lazy" allow="fullscreen" style="width:25%;aspect-ratio:1 / 1;border:0;border-radius:0.5rem;overflow:hidden"></iframe>
+        <!-- 2. Remplacer votre <iframe> par ceci -->
+      <model-viewer 
+        src="modeles/peeper.glb" 
+        alt="Modèle 3D du Peeper (ancêtre du Creeper)"
+        camera-controls 
+        auto-rotate 
+        shadow-intensity="1">
+      </model-viewer>
 
       <h3>Des bugs d'autres mobs</h3>
       <p>Cela arrive que d'autres mobs soit touchés par ce bugde de codage, laissant un modèle étrange parfois même donnant un aspect corrompu aux plus passifs des animaux.</p>
